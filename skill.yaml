@@ -1,0 +1,5 @@
+name: "bug-bounty-audit"
+title: "Bug Bounty Audit"
+description: "Audit a smart contract or program for a bug bounty (Immunefi, Mantis, and similar): triage the program, find candidates, prove them with a PoC, and submit only what is confirmed."
+category: "Work and knowledge"
+include_in_prompt: true
